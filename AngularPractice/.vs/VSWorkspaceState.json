@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.angular",
+    "\\src",
+    "\\src\\app",
+    "\\src\\app\\rxjs"
+  ],
+  "SelectedNode": "\\src\\app\\rxjs\\rxjs-service.ts",
+  "PreviewInSolutionExplorer": false
+}

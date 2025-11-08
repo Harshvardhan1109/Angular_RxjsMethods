@@ -1,1 +1,39 @@
-<p>rxjs-component works!</p>
+<p>Using "ngFor" clause</p>
+<li *ngFor="let sport of asd$ | async;">
+    {{ sport.name }}
+  </li>
+--------------------------------------------
+<p>Using "ngIf" and "ngFor" clause</p>
+<div *ngIf="sportsIds$">
+  <li *ngFor="let sport of sportsIds$ | async;">
+    {{ "Sports Id:"+ sport }}
+  </li>
+</div>
+--------------------------------------------
+<p>Using "ngIf" and "ngFor" clause</p>
+<div *ngIf="sportsNames$">
+  <li *ngFor="let sport of sportsNames$ | async;">
+    {{ "Sports Name:"+ sport }}
+  </li>
+</div>
+
+--------------------------------------------
+<p>Using "@ for" clause</p>
+@for (item of asd$ | async; track item.id) {
+  <li>{{ item.name }}</li>
+} @empty {
+  <p>No items found</p>
+}
+----------------------------------------------
+<p>Using "@ for & @ if and @ else" clause</p>
+@if (asd$ | async; as users) {
+  @if (users.length > 0) {
+    @for (user of users; track user.id) {
+      <li>{{ user.name }}</li>
+    }
+  } @else {
+    <li>No users found.</li>
+  }
+} @else {
+  <li>Loading users...</li>
+}

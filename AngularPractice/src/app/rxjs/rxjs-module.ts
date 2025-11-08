@@ -1,14 +1,16 @@
 import { NgModule } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { AsyncPipe, CommonModule } from '@angular/common';
 
 import { RxjsRoutingModule } from './rxjs-routing-module';
+import { RxjsComponent } from './rxjs-component';
 
 
 @NgModule({
   declarations: [],
   imports: [
     CommonModule,
-    RxjsRoutingModule
+    RxjsRoutingModule,
+    AsyncPipe    
   ]
 })
 export class RxjsModule { }
